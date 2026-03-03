@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #FFF8F0;
+  --cream-dark: #F5EDE0;
+  --sunflower: #F5B731;
+  --sunflower-light: #FBDA6E;
+  --sunflower-deep: #D4941A;
+  --earth-green: #3D6B4F;
+  --earth-green-light: #5A9A6F;
+  --earth-brown: #8B6F47;
+  --text-primary: #2C2418;
+  --text-secondary: #5E4B32;
+  --accent-glow: rgba(245, 183, 49, 0.15);
+}
+
+@theme inline {
+  --color-cream: var(--cream);
+  --color-cream-dark: var(--cream-dark);
+  --color-sunflower: var(--sunflower);
+  --color-sunflower-light: var(--sunflower-light);
+  --color-sunflower-deep: var(--sunflower-deep);
+  --color-earth-green: var(--earth-green);
+  --color-earth-green-light: var(--earth-green-light);
+  --color-earth-brown: var(--earth-brown);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-accent-glow: var(--accent-glow);
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-inter);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--text-primary);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: var(--sunflower-light);
+  color: var(--text-primary);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--cream-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--sunflower);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--sunflower-deep);
+}
